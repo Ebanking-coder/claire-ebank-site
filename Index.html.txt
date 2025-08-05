@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wise E-Banking Activation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      background: white;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      color: #1A2A4E;
+      font-size: 28px;
+    }
+
+    .header h2 {
+      font-weight: normal;
+      margin: 5px 0;
+    }
+
+    .status {
+      text-align: center;
+      color: red;
+      font-weight: bold;
+      font-size: 20px;
+      letter-spacing: 5px;
+      margin-bottom: 20px;
+    }
+
+    .activation-section {
+      background-color: #f1f1f1;
+      padding: 20px;
+      border-radius: 5px;
+    }
+
+    .activation-section h3 {
+      font-size: 22px;
+      font-weight: bold;
+      text-decoration: underline;
+      display: flex;
+      align-items: center;
+    }
+
+    .activation-section h3::before {
+      content: "🔒";
+      margin-right: 10px;
+    }
+
+    .button-verify {
+      background-color: #0078D4;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+
+    .wallet-info {
+      margin-top: 20px;
+    }
+
+    .wallet-info b {
+      font-size: 18px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .wallet-info p {
+      font-family: monospace;
+      font-size: 16px;
+      margin: 2px 0;
+    }
+
+    .memo {
+      font-weight: bold;
+      font-style: italic;
+      margin-top: 10px;
+    }
+
+    .required-badge {
+      display: inline-block;
+      background: red;
+      color: white;
+      font-size: 14px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-left: 10px;
+    }
+
+    .payment-confirmation {
+      margin-top: 25px;
+    }
+
+    .payment-confirmation h4 {
+      font-size: 18px;
+      font-weight: bold;
+      color: green;
+    }
+
+    .button-paid {
+      background: orange;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 12px;
+      color: #888;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Wise_Logo_2021.svg" alt="Wise Logo" width="120"><br>
+      <h1>Wise</h1>
+      <h2>E-BANKING & SERVICES</h2>
+      <strong style="font-size: 18px;">Claire Turpin</strong>
+    </div>
+
+    <div class="status">Pending</div>
+
+    <div class="activation-section">
+      <h3>Activation Instructions</h3>
+      <p>Provide your registered Phone Number or Email.<br>
+      Verify your identity using the secure code sent to your contact method.</p>
+      <p><strong>Click the button below!!!</strong></p>
+      <button class="button-verify">🔐 Verify Your Account</button>
+
+      <div class="wallet-info">
+        <p>Pay the one-time <strong>$30 CAD Authentication Fee</strong> using the XRP Wallet Address provided. As part of the authentication process this is <strong>required !!!</strong></p>
+
+        <b><u>XRP WALLET DEPOSIT ADDRESS:</u></b>
+        <p>rJn2zAPdFA193sixJwuFixRkYDUtx3apQh</p>
+
+        <b class="memo">MEMO:</b>
+        <p>501352654 <span class="required-badge">Required</span></p>
+      </div>
+
+      <div class="payment-confirmation">
+        <h4>✅ Once payment is completed:</h4>
+        <p>Click the <strong>“I HAVE PAID”</strong> button on the secure portal to confirm and activate.</p>
+        <button class="button-paid">I’ve transferred the money</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2025 Wise E-Banking | All rights reserved.
+    </div>
+  </div>
+
+</body>
+</html>
